@@ -1,7 +1,6 @@
-# Getting Started
 ## Clone The Project
 1. CD into the working directory.
-1. Open terminal and run the following commands:
+1. Open a terminal and run the following commands:
 1. git clone https://github.com/ibtehaz/star-wars-blog.git
 1. cd star-wars-blog
 
@@ -12,6 +11,6 @@
 ## Configuration
 1. Ask repository owners for .env and database credentials
 ## Migrate Database
-1. php artisan migrate
+1. PHP artisan migrate
 ## Run Application
-1. php artisan serve
+1. PHP artisan serve
