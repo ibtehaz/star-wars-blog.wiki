@@ -14,21 +14,4 @@
 ## Migrate Database
 1. php artisan migrate
 ## Run Application
-php artisan serve
-Getting Started
-Clone The Project
-CD into working directory.
-Open terminal and run the following commands:
-git clone https://github.com/ibtehaz/star-wars-blog.git
-cd star-wars-blog
-
-Install Laravel Dependencies
-composer install
-Install Frontend Dependencies
-npm install && npm run dev
-Configuration
-Ask repository owners for .env and database credentials
-Migrate Database
-php artisan migrate
-Run Application
-php artisan serve
+1. php artisan serve
