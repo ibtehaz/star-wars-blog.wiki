@@ -38,8 +38,6 @@
 
 3. Next click the "Delete" link on the tab which contains the post you want to delete. Be extra careful since there is no warning when deleting a post. Once a post is deleted, there is no way to get it back!
 
-![image](https://user-images.githubusercontent.com/44003445/165690346-3978b234-ec2f-45ad-b364-6db76fafb352.png)
-
 ***
 ## View a Post:
 1. To view a post you can press the red button that says "Read More." Alternately, you can also click on the title and you will be redirected to the post.
