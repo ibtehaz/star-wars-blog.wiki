@@ -35,4 +35,9 @@
 
 ***
 ## Comment on a Post:
-1. To comment on a post, you must be signed into an account. To do so, please refer to 
+1. To comment on a post, you must be signed into an account. To do so, please refer to the "Register an Account | Log In | Log Out" page of this wiki.
+2. Once you are signed in, go to the page you wish to make a comment on and scroll down until you see a box that says "Don't forget to leave a comment!" and click on it. This is where you can start typing your comment.
+
+![image](https://user-images.githubusercontent.com/44003445/165693121-2ebfcab4-446e-42ad-923d-fb020eea4a47.png)
+
+3. Lastly, click the red button that says "Post." 
