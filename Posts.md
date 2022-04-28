@@ -17,12 +17,22 @@
 
 ![image](https://user-images.githubusercontent.com/44003445/165677920-979621e0-6b28-478e-a282-2392daf84b8f.png)
 
-2. Next click the 
+2. Next click the "Dashboard" item. This will take you to the dashboard page where you can see all of the posts available on The Jedi Council website.
+
+![image](https://user-images.githubusercontent.com/44003445/165689919-68c4a224-d03f-4220-8c12-ffdbe7b282c9.png)
+
+3. Next click the "Edit" link on the tab which contains the post you want to edit. You will be taken to a form that contains all of the previous data of the post. This is where you can make any necessary changes.
+
+![image](https://user-images.githubusercontent.com/44003445/165690346-3978b234-ec2f-45ad-b364-6db76fafb352.png)
+
+4. Lastly, press the red button to update the post.
 
 ***
 ## View a Post:
-1. 
+1. To view a post you can press the red button that says "Read More." Alternately, you can also click on the title and you will be redirected to the post.
+
+![image](https://user-images.githubusercontent.com/44003445/165690881-0ad0b4d9-9f69-4817-a1a5-7d4a3d1fada3.png)
 
 ***
 ## Comment on a Post:
-1. 
+1. To comment on a post, you must be signed into an account. To do so, please refer to 
