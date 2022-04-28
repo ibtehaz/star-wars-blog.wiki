@@ -13,7 +13,7 @@
 
 ***
 ## Edit a Post:
-1. To create a post you must have admin privileges. Once you are signed into an admin account, you will be able to see two new items in the dropdown menu where you log out. To find that dropdown menu click "Welcome, NAME" where NAME is the name you provided when creating your account.
+1. To edit a post you must have admin privileges. Once you are signed into an admin account, you will be able to see two new items in the dropdown menu where you log out. To find that dropdown menu click "Welcome, NAME" where NAME is the name you provided when creating your account.
 
 ![image](https://user-images.githubusercontent.com/44003445/165677920-979621e0-6b28-478e-a282-2392daf84b8f.png)
 
@@ -26,6 +26,19 @@
 ![image](https://user-images.githubusercontent.com/44003445/165690346-3978b234-ec2f-45ad-b364-6db76fafb352.png)
 
 4. Lastly, press the red button to update the post.
+***
+## Delete a Post:
+1. To delete a post you must have admin privileges. Once you are signed into an admin account, you will be able to see two new items in the dropdown menu where you log out. To find that dropdown menu click "Welcome, NAME" where NAME is the name you provided when creating your account.
+
+![image](https://user-images.githubusercontent.com/44003445/165677920-979621e0-6b28-478e-a282-2392daf84b8f.png)
+
+2. Next click the "Dashboard" item. This will take you to the dashboard page where you can see all of the posts available on The Jedi Council website.
+
+![image](https://user-images.githubusercontent.com/44003445/165689919-68c4a224-d03f-4220-8c12-ffdbe7b282c9.png)
+
+3. Next click the "Delete" link on the tab which contains the post you want to delete. Be extra careful since there is no warning when deleting a post. Once a post is deleted, there is no way to get it back!
+
+![image](https://user-images.githubusercontent.com/44003445/165690346-3978b234-ec2f-45ad-b364-6db76fafb352.png)
 
 ***
 ## View a Post:
