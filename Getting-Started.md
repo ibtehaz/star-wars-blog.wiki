@@ -15,7 +15,7 @@
 ## Run Application
 1. PHP artisan serve
 
-To SAIL-ize your application
+# To SAIL-ize your application
 1. To Sail-ize our web application, run the following command after cloning the repository:
 
 composer require laravel/sail --dev && php artisan sail:install
